@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/numerical-methods/static/css/main.f86e3d23.css",
+    "main.js": "/numerical-methods/static/js/main.4cd6eff3.js",
+    "index.html": "/numerical-methods/index.html",
+    "main.f86e3d23.css.map": "/numerical-methods/static/css/main.f86e3d23.css.map",
+    "main.4cd6eff3.js.map": "/numerical-methods/static/js/main.4cd6eff3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f86e3d23.css",
+    "static/js/main.4cd6eff3.js"
+  ]
+}
