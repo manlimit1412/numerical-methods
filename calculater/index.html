@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>เว็บคำนวณ Numerical</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ✅ เพิ่มบรรทัดนี้เพื่อโหลด math.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.12.0/math.min.js"></script>
+</head>
+<body>
+  <h1>เครื่องคิดเลขออนไลน์ 💡</h1>
+
+  <div class="container">
+    <input type="text" id="expr" placeholder="ใส่สมการ เช่น x^2 + 2*x - 3">
+    <input type="number" id="x" placeholder="ค่า x">
+    <button onclick="calculate()">คำนวณ</button>
+
+    <h2 id="result">ผลลัพธ์: -</h2>
+  </div>
+
+  <!-- ✅ เรียกไฟล์ JS หลังสุด -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  text-align: center;
+  padding: 30px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 300px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+#plot {
+  margin-top: 30px;
+  width: 90%;
+  height: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+pre {
+  background-color: #fff;
+  text-align: left;
+  padding: 15px;
+  width: 80%;
+  margin: 20px auto;s
+  border-radius: 10px;
+}
